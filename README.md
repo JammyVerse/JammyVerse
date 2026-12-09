@@ -2,34 +2,28 @@
 
 *Curiosity without boundaries.*
 
-A personal universe of ideas, experiments and creations.
+---
+
+## Project Universe
+
+### Quantitative Finance
+Models, strategies and markets.
+
+### Human & AI
+Behaviour, cognition and interaction.
+
+### Playground
+Ideas, products and experiments.
 
 ---
 
-## About Me
-
-An independent explorer interested in technology, human behaviour, finance, everyday innovation and creative expression.
-
-Learning by building. Thinking across disciplines.
-
-## Exploration Areas
-
-| Domain | Interests |
-| :--- | :--- |
-| Quantitative Finance | Financial data, quantitative strategies and market experiments |
-| Everyday Innovation | Technology for real-world problems and everyday life |
-| AI & Product Development | AI applications, agents and independent products |
-| Art & Creative Technology | Photography, generative art and human–AI co-creation |
-| Human & AI | Human–AI interaction, behaviour and decision-making |
-| Experimental Lab | Computational modelling, emerging technologies and experiments |
-
 ## Selected Projects
 
-### FloraMuse
+**FloraMuse**
 
-An AI-powered floral design assistant connecting digital creativity with real-world materials.
+AI-powered floral design grounded in real-world constraints.
 
-**Status:** Working prototype
+*Playground · Working prototype*
 
 ---
 
