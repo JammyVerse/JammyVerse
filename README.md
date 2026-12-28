@@ -25,6 +25,12 @@ AI-powered floral design grounded in real-world constraints.
 
 *Playground · Working prototype*
 
+**[Physical AI Safety Lab](Projects/Physical-AI-Safety-Lab/README.md)**
+
+Learning how robots perceive their surroundings and predict behavioural safety risks under uncertainty.
+
+*Human & AI · Applied machine learning · Work in progress*
+
 ---
 
 *Always exploring. Always building.*
