@@ -19,6 +19,12 @@ Ideas, products and experiments.
 
 ## Selected Projects
 
+**[Everyday Bridge](Projects/Everyday-Bridge/README.md)**
+
+An AI-assisted digital inclusion prototype exploring how people can navigate everyday digital services with greater clarity and control.
+
+*Human & AI · Product development · Live prototype (V6)*
+
 **FloraMuse**
 
 AI-powered floral design grounded in real-world constraints.
